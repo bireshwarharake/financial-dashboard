@@ -1,0 +1,5 @@
+{
+  "name": "Glassmorphic Financial Dashboard",
+  "description": "A modern, real-time financial portfolio tracker with glassmorphism UI, tracking crypto and stocks using live APIs.",
+  "requestFramePermissions": []
+}
